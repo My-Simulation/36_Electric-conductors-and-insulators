@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d7f8c8b9d71efab4c8f2200ef1f84de5, type: 3}
+  m_Name: Bulb
+  m_EditorClassIdentifier: 
+  zoomValue: 7.4
+  horizontalValue: 0
+  verticalValue: 10
+  desiredPanValue: {x: 0, y: 0.5, z: 0}
+  zoomDampening: 2
+  rotationDampening: 1
+  panDampening: 2
+  zoomRate: 1
+  minZoom: 7.2
+  maxZoom: 7.6
+  isUseHorizontalLimit: 1
+  minHorizontalValue: -5
+  maxHorizontalValue: 5
+  useVLimit: 1
+  minVerticalValue: 9
+  maxVerticalValue: 14

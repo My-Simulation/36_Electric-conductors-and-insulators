@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - HotContainer
+  - ColdContainer
+  - Fuse
+  - Cell
+  - Switch
+  - Wire
+  - Water
+  - Battry
+  - Target
+  - Semi_Bold_Text
+  - Bold_Text
+  - MenuButton
+  - Non_LocalisezText
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - GlassSurface
+  - Water
+  - UI
+  - FX_1
+  - FX_2
+  - MetalRod
+  - Sun
+  - Watch_Radiation
+  - Euglena
+  - Arrow
+  - Mirror
+  - glow
+  - glow1
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
