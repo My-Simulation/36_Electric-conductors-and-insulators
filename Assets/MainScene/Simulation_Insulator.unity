@@ -1354,10 +1354,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: U]HZFTL
+  m_text: "\uA08C\u0C32\u0C41\u0C17\u0C41"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 35e15d3ff4dd546fdb87d9fe6a6a61ce, type: 2}
-  m_sharedMaterial: {fileID: -7009053515240809453, guid: 35e15d3ff4dd546fdb87d9fe6a6a61ce,
+  m_fontAsset: {fileID: 11400000, guid: 67383329531366243b87f65c233aaae8, type: 2}
+  m_sharedMaterial: {fileID: 913399762488261240, guid: 67383329531366243b87f65c233aaae8,
     type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
@@ -2254,6 +2254,11 @@ PrefabInstance:
     - target: {fileID: 6750471191455418881, guid: 7af0f1d65bebe814ba012f3671e0f8cc,
         type: 3}
       propertyPath: toggleButton
+      value: 
+      objectReference: {fileID: 541354696}
+    - target: {fileID: 6750471191455418881, guid: 7af0f1d65bebe814ba012f3671e0f8cc,
+        type: 3}
+      propertyPath: fullscreenBtn
       value: 
       objectReference: {fileID: 541354696}
     - target: {fileID: 6750471191455418881, guid: 7af0f1d65bebe814ba012f3671e0f8cc,
@@ -7559,6 +7564,7 @@ MonoBehaviour:
   - {fileID: 5680549755815987477}
   - {fileID: 2020274589}
   - {fileID: 1033490228}
+  - {fileID: 944935536}
   - {fileID: 922668932}
   HeadingLangText: {fileID: 2081386150571791506}
   arrowLanguage: {fileID: 8030576506117967939}
@@ -13142,7 +13148,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 93.5, y: -310}
+  m_AnchoredPosition: {x: 93.5, y: -380}
   m_SizeDelta: {x: 187, y: 60}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &922668932
@@ -13414,7 +13420,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &944935535
 RectTransform:
   m_ObjectHideFlags: 0
@@ -13430,9 +13436,9 @@ RectTransform:
   - {fileID: 176979810}
   m_Father: {fileID: 5174463666260818254}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: -75}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 93.5, y: -310}
   m_SizeDelta: {x: 187, y: 60}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &944935536
@@ -23252,7 +23258,7 @@ MonoBehaviour:
   - {fileID: 8300000, guid: 535273bc07b211a4d8e46ee2d5aa84f9, type: 3}
   audioClips_Hindi:
   - {fileID: 8300000, guid: e46c0f884a214f547a5fb295cebdce5a, type: 3}
-  - {fileID: 8300000, guid: 2fc0f8b1cc07e5540a35268a0f1790c9, type: 3}
+  - {fileID: 8300000, guid: bda715219fcaf8e4ab281ac7ae1ba4ac, type: 3}
   - {fileID: 8300000, guid: 786cf18969b6bc44e896f0b265536977, type: 3}
   - {fileID: 8300000, guid: be1c069f367255d43beb8cb2e24117da, type: 3}
   - {fileID: 8300000, guid: 9c1d9d108f76e024899d940616178117, type: 3}
@@ -23284,7 +23290,23 @@ MonoBehaviour:
   - {fileID: 8300000, guid: aef934b9ee4c3eb4787589d8358c67bc, type: 3}
   - {fileID: 8300000, guid: 0222cb9304b261d4db986324718042ce, type: 3}
   - {fileID: 8300000, guid: e7505793e4037c7498cb8a6aa818d1d6, type: 3}
-  audioClips_Telugu: []
+  audioClips_Telugu:
+  - {fileID: 8300000, guid: 6cade949a472bad4ab863724b00f46ff, type: 3}
+  - {fileID: 8300000, guid: 4a77ed5f8ef1d5140acd409527bb5784, type: 3}
+  - {fileID: 8300000, guid: 8bcaf2f33e0d6244697be5bc08ff5458, type: 3}
+  - {fileID: 8300000, guid: 8e1c425455c9ed0489c58d21b0dd864f, type: 3}
+  - {fileID: 8300000, guid: 09abd7de463c40f48bb2fb540fde0c52, type: 3}
+  - {fileID: 8300000, guid: 52dfab29460381142a64269d50ed74b9, type: 3}
+  - {fileID: 8300000, guid: 073bba3de6df62543a33b97c0f60370f, type: 3}
+  - {fileID: 8300000, guid: 2c79f63d6939b59498107f5b9cc8ca3c, type: 3}
+  - {fileID: 8300000, guid: 6d6a32acb7dc23644becfadd8c229979, type: 3}
+  - {fileID: 8300000, guid: 0a1e19f7c23acf0418868f5c7435ed4a, type: 3}
+  - {fileID: 8300000, guid: 953b0b6971c2f994a954c10e1b544992, type: 3}
+  - {fileID: 8300000, guid: 0803c8af5861bf8438b50acb7e6c2910, type: 3}
+  - {fileID: 8300000, guid: b367289a2ff71ec45a622d93a3874fbc, type: 3}
+  - {fileID: 8300000, guid: 6587d6d41f52f2c46acea162d731f9fa, type: 3}
+  - {fileID: 8300000, guid: b367289a2ff71ec45a622d93a3874fbc, type: 3}
+  - {fileID: 8300000, guid: a37a5cad53156e04abaafe909c7c6cb0, type: 3}
   audioClips_Odia:
   - {fileID: 8300000, guid: 36dd372811395424c824baf99f3c5bf1, type: 3}
   - {fileID: 8300000, guid: 6d9cc1790fca3284dba7202bff28052a, type: 3}
@@ -38155,8 +38177,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 1.75, y: -208.78522}
-  m_SizeDelta: {x: 183.5, y: 337.5704}
+  m_AnchoredPosition: {x: 1.75, y: -71.9613}
+  m_SizeDelta: {x: 183.5, y: 63.9225}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &5174463666260818255
 MonoBehaviour:
@@ -41467,8 +41489,8 @@ MonoBehaviour:
   DevanagariBold: {fileID: 11400000, guid: f632628fffa63c44485b6d3b9336a939, type: 2}
   GujaratiRegular: {fileID: 11400000, guid: 3f9ca8a0ab2a4d64eb511f5ad1681560, type: 2}
   GujaratiBold: {fileID: 11400000, guid: d8ef04e9740d63745a32e63aebcfa0cb, type: 2}
-  TeluguRegular: {fileID: 11400000, guid: 3f9ca8a0ab2a4d64eb511f5ad1681560, type: 2}
-  TeluguBold: {fileID: 11400000, guid: d8ef04e9740d63745a32e63aebcfa0cb, type: 2}
+  TeluguRegular: {fileID: 11400000, guid: 67383329531366243b87f65c233aaae8, type: 2}
+  TeluguBold: {fileID: 11400000, guid: 7cdd2dab8b6283f4da093127184cd181, type: 2}
   OdiaRegular: {fileID: 11400000, guid: 51c64e8badfaa4e74ad3c8ece18b9970, type: 2}
   OdiaBold: {fileID: 11400000, guid: add5facae72934745bc4199b14dc88f6, type: 2}
   OnClickLabel:

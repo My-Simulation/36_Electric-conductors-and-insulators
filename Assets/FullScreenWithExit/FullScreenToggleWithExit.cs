@@ -2,15 +2,17 @@ using System.Runtime.InteropServices;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
+
 public class FullScreenToggleWithExit : MonoBehaviour
 {
-     [DllImport("__Internal")]
+    [DllImport("__Internal")]
     private static extern void RequestFullscreen();
 
     private float lastTapTime = 0f;
     private float doubleTapDelay = 0.3f;
 
     [Header("UI data")]
+    public Button fullscreenBtn;
     public Image fullScreenBtnImg;
     public Sprite fullscreenSprite;
     public Sprite minScreenSprite;
@@ -26,7 +28,6 @@ public class FullScreenToggleWithExit : MonoBehaviour
     {
         // Touch-based double-tap (for mobile)
 
-        Debug.Log("toggleScreent: " + Screen.fullScreen);
         
          //Mouse double-click (for desktop)
         if (Input.GetMouseButtonDown(0))
@@ -37,6 +38,7 @@ public class FullScreenToggleWithExit : MonoBehaviour
             }
 
             lastTapTime = Time.time;
+
         }
 
         if (Screen.fullScreen != lastFullscreenState)
@@ -57,28 +59,19 @@ public class FullScreenToggleWithExit : MonoBehaviour
 
     public void M_OnToggleButton()
     {
-        if (!Screen.fullScreen)
-        {
-            Screen.fullScreen = true;
+#if UNITY_WEBGL && !UNITY_EDITOR
             RequestFullscreen();
-        }
-        else
-        {
-            Screen.fullScreen=false;
-        }
+#else
+        Screen.fullScreen = !Screen.fullScreen;
+#endif
     }
 
 
     public void UpdateBtnSprite(bool isFullScreen)
     {
-        if (isFullScreen)
-        {
-            fullScreenBtnImg.sprite = fullscreenSprite;
-        }
-        else
-        {
-            fullScreenBtnImg.sprite=minScreenSprite; 
-        }
+        if (fullScreenBtnImg == null) return;
+
+        fullScreenBtnImg.sprite = isFullScreen ? fullscreenSprite : minScreenSprite;
     }
 
 }

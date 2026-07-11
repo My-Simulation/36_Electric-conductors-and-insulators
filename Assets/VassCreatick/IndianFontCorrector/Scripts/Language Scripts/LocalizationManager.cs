@@ -422,31 +422,37 @@ public class LocalizationManager : MonoBehaviour
         {
             case Language.English:
                 HeadingLangText.text = "English";
+                HeadingLangText.fontSize = 18f;
                 HeadingLangText.font = (TMP_FontAsset)Resources.Load("TamilFont/Duplicate_Poppins-SemiBold SDF");
                 break;
 
             case Language.Gujrathi:
                 HeadingLangText.text = "ગુજરાતી";
+                HeadingLangText.fontSize = 18f;
                 HeadingLangText.font = (TMP_FontAsset)Resources.Load("GujrathiFonts/NotoSansGujarati-Bold SDF");
                 break;
 
             case Language.Hindi:
                 HeadingLangText.text = "हिंदी";
+                HeadingLangText.fontSize =21.5f;
                 HeadingLangText.font = (TMP_FontAsset)Resources.Load("HindiFonts/NotoSansDevanagari-Semi Bold");
                 break;
 
             case Language.Marathi:
                 HeadingLangText.text = "मराठी";
+                 HeadingLangText.fontSize =21.5f;
                 HeadingLangText.font = (TMP_FontAsset)Resources.Load("HindiFonts/NotoSansDevanagari-Semi Bold");
                 break;
 
             case Language.Telugu:
                 HeadingLangText.text = "తెలుగు";
-                HeadingLangText.font = (TMP_FontAsset)Resources.Load("TamilFont/Duplicate_Poppins-SemiBold SDF");
+                 HeadingLangText.fontSize =21.5f;
+                HeadingLangText.font = (TMP_FontAsset)Resources.Load("TeluguFonts/NotoSansTelugu-SemiBold");
                 break;
 
             case Language.Odia:
                 HeadingLangText.text = "ଓ଼ଡିଆ";
+                 HeadingLangText.fontSize =21.5f;
                 HeadingLangText.font = (TMP_FontAsset)Resources.Load("OdiaFonts/NotoSansOriya-Semibold");
                 break;
         }
