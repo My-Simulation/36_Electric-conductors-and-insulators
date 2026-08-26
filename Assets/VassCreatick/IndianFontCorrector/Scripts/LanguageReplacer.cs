@@ -93,7 +93,7 @@ public class LanguageReplacer : MonoBehaviour
             English = (TMP_FontAsset)Resources.Load("TamilFont/Poppins-Light SDF");
             Tamil = (TMP_FontAsset)Resources.Load("TamilFont/NotoSansTamil-Regular SDF");
             Hindi = (TMP_FontAsset)Resources.Load("HindiFonts/NotoSansDevanagari-Regular SDF");
-            Telugu = (TMP_FontAsset)Resources.Load("TeluguFonts/NotoSansTelugu-Regular SDF");
+            Telugu = (TMP_FontAsset)Resources.Load("TeluguFonts/NotoSansTelugu-Regular");
             Kannada = (TMP_FontAsset)Resources.Load("KannadaFont/NotoSans Kannada Regular SDF");
             Malayalam = (TMP_FontAsset)Resources.Load("MalayalamFont/NotoSansMalayalam-Regular SDF");
             Bengali = (TMP_FontAsset)Resources.Load("BengaliFonts/NotoSansBengali-Regular SDF");

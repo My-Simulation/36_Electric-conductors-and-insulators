@@ -114,6 +114,7 @@ public class LocalizationManager : MonoBehaviour
                 enabledButtonIndices.Add(2); // Hindi
                 enabledButtonIndices.Add(3); // Marathi
                 enabledButtonIndices.Add(4); // Telugu
+                enabledButtonIndices.Add(5); 
             }
         }
         else
@@ -123,6 +124,7 @@ public class LocalizationManager : MonoBehaviour
             enabledButtonIndices.Add(2); // Hindi
             enabledButtonIndices.Add(3); // Marathi
             enabledButtonIndices.Add(4); // Telugu
+            enabledButtonIndices.Add(5); 
         }
 
         // Apply visibility to LangButtons based on enabledButtonIndices
@@ -233,6 +235,11 @@ public class LocalizationManager : MonoBehaviour
 
             case "te":
                 return Language.Telugu;
+
+            case "od":
+                return Language.Odia;
+                
+
 
             default:
                 return null;
@@ -435,17 +442,17 @@ public class LocalizationManager : MonoBehaviour
             case Language.Hindi:
                 HeadingLangText.text = "हिंदी";
                 HeadingLangText.fontSize =21.5f;
-                HeadingLangText.font = (TMP_FontAsset)Resources.Load("HindiFonts/NotoSansDevanagari-Semi Bold");
+                HeadingLangText.font = (TMP_FontAsset)Resources.Load("HindiFonts/NotoSansDevanagari-Bold SDF");
                 break;
 
             case Language.Marathi:
                 HeadingLangText.text = "मराठी";
                  HeadingLangText.fontSize =21.5f;
-                HeadingLangText.font = (TMP_FontAsset)Resources.Load("HindiFonts/NotoSansDevanagari-Semi Bold");
+                HeadingLangText.font = (TMP_FontAsset)Resources.Load("HindiFonts/NotoSansDevanagari-Bold SDF");
                 break;
 
             case Language.Telugu:
-                HeadingLangText.text = "తెలుగు";
+                HeadingLangText.text = "ꂌలుగు";
                  HeadingLangText.fontSize =21.5f;
                 HeadingLangText.font = (TMP_FontAsset)Resources.Load("TeluguFonts/NotoSansTelugu-SemiBold");
                 break;
